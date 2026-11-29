@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T15:25:28.382Z",
+ "updatedAt": "2026-11-29T15:27:24.928Z",
  "matches": [
   {
    "id": "af:1332244",
@@ -11473,9 +11473,12 @@
     "sourceId": "tsdb:139107",
     "badge": "https://r2.thesportsdb.com/images/media/team/badge/paw2ia1768358478.png"
    },
-   "status": "scheduled",
-   "rawStatus": "NS",
-   "score": null,
+   "status": "finished",
+   "rawStatus": "FT",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
    "venue": "COS Sports Plaza"
   },
   {
