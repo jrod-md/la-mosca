@@ -1,22 +1,22 @@
 {
- "fittedAt": "2026-11-01T16:32:36.471Z",
+ "fittedAt": "2026-12-02T07:28:10.197Z",
  "source": "World Football Elo Ratings (eloratings.net), Panama results",
  "since": "2006-01-01",
- "trainedOn": 301,
+ "trainedOn": 303,
  "params": {
-  "base": 0.0984375,
-  "slope": 0.7500000000000001,
-  "rho": -0.03875000000000001
+  "base": 0.09257812500000001,
+  "slope": 0.75546875,
+  "rho": -0.04625
  },
  "metrics": {
   "model": {
-   "n": 301,
-   "scoreLogLoss": 2.6934608028178157,
-   "resultLogLoss": 0.9104749707713042
+   "n": 303,
+   "scoreLogLoss": 2.6893960564687327,
+   "resultLogLoss": 0.909664378243544
   },
   "baseline": {
-   "n": 301,
-   "resultLogLoss": 0.9390188729189541
+   "n": 303,
+   "resultLogLoss": 0.9388135199914691
   }
  },
  "method": "Pre-match Elo gap (+100 home) -> Dixon-Coles Poisson; coordinate search on exact-score log loss"

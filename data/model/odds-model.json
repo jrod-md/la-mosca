@@ -1,36 +1,36 @@
 {
- "fittedAt": "2026-11-01T16:32:34.952Z",
- "trainedOn": 989,
+ "fittedAt": "2026-12-02T07:28:08.990Z",
+ "trainedOn": 1003,
  "range": {
   "from": "2022-02-05T01:00:00.000Z",
-  "to": "2026-11-01T01:30:00.000Z"
+  "to": "2026-11-29T01:30:00.000Z"
  },
  "params": {
   "elo": {
-   "k": 17.8515625,
+   "k": 17.666015625,
    "homeAdvantage": 0,
-   "seasonRegression": 0.2906250000000001,
+   "seasonRegression": 0.2765625,
    "initial": 1500,
    "newcomer": 1450
   },
   "goals": {
-   "base": 0.06484375,
-   "home": 0.1953125,
-   "slope": 1.0734375,
-   "rho": -0.0753125
+   "base": 0.07285156250000001,
+   "home": 0.190625,
+   "slope": 1.0632812499999997,
+   "rho": -0.07250000000000001
   }
  },
  "metrics": {
   "model": {
-   "n": 939,
-   "resultLogLoss": 1.0567197696395174,
-   "scoreLogLoss": 2.812451897498315,
-   "brier": 0.6369656940479467
+   "n": 953,
+   "resultLogLoss": 1.0567204102407477,
+   "scoreLogLoss": 2.817933973643187,
+   "brier": 0.6367463850432983
   },
   "baseline": {
-   "n": 939,
-   "resultLogLoss": 1.0934042860615278,
-   "brier": 0.6630251766526136
+   "n": 953,
+   "resultLogLoss": 1.0932655554382262,
+   "brier": 0.6629277800553176
   }
  },
  "method": "Walk-forward Elo + Dixon-Coles Poisson, coordinate search on exact-score log loss"
