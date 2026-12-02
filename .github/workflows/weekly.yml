@@ -1,0 +1,57 @@
+name: Weekly diary
+
+# Every Monday, posts last week's bets (Monday to Sunday, Panama time) as a comment on the
+# "Diario de la mosca" issue, so the owner gets one email a week. A week without bets posts nothing.
+on:
+  schedule:
+    - cron: '17 13 * * 1' # Mondays, 08:17 in Panama
+  workflow_dispatch:
+    inputs:
+      to:
+        description: 'Last day of the week to post (YYYY-MM-DD); empty for last week'
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  diary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Write the diary
+        env:
+          TO: ${{ inputs.to }}
+        run: |
+          if [ -n "$TO" ]; then
+            node scripts/run-ts.mjs scripts/weekly-diary.ts --to "$TO" > diary.md
+          else
+            node scripts/run-ts.mjs scripts/weekly-diary.ts > diary.md
+          fi
+          cat diary.md
+      - name: Post it on the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          if [ ! -s diary.md ]; then
+            echo 'No bets this week; nothing to post.'
+            exit 0
+          fi
+          title='Diario de la mosca'
+          number=$(gh issue list --state all --search "in:title \"$title\"" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -z "$number" ]; then
+            url=$(gh issue create --title "$title" \
+              --body 'Resumen semanal de las apuestas de la mosca. Cada lunes se agrega un comentario con la semana anterior; las semanas sin apuestas no se publican.')
+            number=${url##*/}
+            gh issue pin "$number" || echo 'Could not pin the issue; pin it by hand if wanted.'
+          fi
+          printf '\ncc @%s\n' "$OWNER" >> diary.md
+          gh issue comment "$number" --body-file diary.md
