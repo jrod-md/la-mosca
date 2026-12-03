@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-02T06:13:32.452Z",
+ "updatedAt": "2026-12-03T07:03:27.821Z",
  "phase": "live",
  "lastInfancyMatch": "af:1583782",
  "state": {
   "circuitSha": "b39942b5a598a988ffddda0a74bbbc9f1c7fae73f9688658c1183f87ca3f6783",
-  "bankroll": 47.99,
+  "bankroll": 44.13,
   "bankruptcies": 0,
   "boldness": 0.615,
   "winStreak": 1,
@@ -1320,6 +1320,6 @@
    2.9970988067234234
   ],
   "settled": 855,
-  "driveBaseline": 0.496413
+  "driveBaseline": 0.496199
  }
 }
