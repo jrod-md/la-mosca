@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:30:09.922Z",
+ "updatedAt": "2026-12-06T15:33:29.019Z",
  "matches": [
   {
    "id": "af:1332244",
@@ -11502,9 +11502,12 @@
     "sourceId": "tsdb:139738",
     "badge": "https://r2.thesportsdb.com/images/media/team/badge/lkhkf11589297941.png"
    },
-   "status": "scheduled",
-   "rawStatus": "NS",
-   "score": null,
+   "status": "finished",
+   "rawStatus": "PEN",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
    "venue": "COS Sports Plaza"
   },
   {

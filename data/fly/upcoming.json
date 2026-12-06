@@ -1,81 +1,6 @@
 {
- "generatedAt": "2026-12-05T15:33:05.695Z",
+ "generatedAt": "2026-12-06T15:36:24.836Z",
  "matches": [
-  {
-   "id": "af:1653409",
-   "competition": "lpf",
-   "league": "Panama Liga Panamena de Futbol",
-   "round": null,
-   "kickoff": "2026-12-05T23:00:00.000Z",
-   "kickoffTimeKnown": true,
-   "venue": "COS Sports Plaza",
-   "home": {
-    "key": "plaza-amador",
-    "name": "Plaza Amador",
-    "badge": "https://r2.thesportsdb.com/images/media/team/badge/78pior1589297968.png"
-   },
-   "away": {
-    "key": "arabe-unido",
-    "name": "Árabe Unido",
-    "badge": "https://r2.thesportsdb.com/images/media/team/badge/lkhkf11589297941.png"
-   },
-   "odds": {
-    "result": {
-     "home": 1.42,
-     "draw": 4.35,
-     "away": 8.02
-    },
-    "total25": {
-     "over": 1.88,
-     "under": 1.9
-    },
-    "btts": {
-     "yes": 2.12,
-     "no": 1.7
-    },
-    "correctScore": [
-     {
-      "score": "2-0",
-      "odds": 6.53
-     },
-     {
-      "score": "1-0",
-      "odds": 6.8
-     },
-     {
-      "score": "1-1",
-      "odds": 8.48
-     },
-     {
-      "score": "2-1",
-      "odds": 9.21
-     },
-     {
-      "score": "3-0",
-      "odds": 9.91
-     },
-     {
-      "score": "0-0",
-      "odds": 11.56
-     },
-     {
-      "score": "3-1",
-      "odds": 13.99
-     },
-     {
-      "score": "4-0",
-      "odds": 20.07
-     }
-    ]
-   },
-   "probabilities": {
-    "home": 0.665,
-    "draw": 0.217,
-    "away": 0.118,
-    "over25": 0.502,
-    "btts": 0.444
-   }
-  },
   {
    "id": "elo:2026-12-09:PE-PA",
    "competition": "panama",
@@ -152,16 +77,5 @@
    }
   }
  ],
- "recentNational": [
-  {
-   "date": "2026-11-15",
-   "home": "PA",
-   "away": "CW",
-   "league": "Liga de Naciones Concacaf",
-   "score": {
-    "home": 2,
-    "away": 0
-   }
-  }
- ]
+ "recentNational": []
 }
