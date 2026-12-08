@@ -1216,6 +1216,26 @@
     "veraguas": 0.6035,
     "nt:PA": 0.2591
    }
+  },
+  {
+   "date": "2026-12-08",
+   "affinity": {
+    "alianza": 0.5131,
+    "arabe-unido": 0.5437,
+    "atletico-chiriqui": 0.4698,
+    "potros-del-este": 0.2253,
+    "herrera": 0.4433,
+    "independiente": 0.6302,
+    "plaza-amador": 0.4347,
+    "san-francisco": 0.3581,
+    "sporting-sm": 0.4984,
+    "tauro": 0.0661,
+    "umecit": 0.3456,
+    "union-cocle": 0.1631,
+    "universitario": 0.3369,
+    "veraguas": 0.6035,
+    "nt:PA": 0.2591
+   }
   }
  ]
 }
