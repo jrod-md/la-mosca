@@ -59,3 +59,9 @@ Dinero ficticio. Esto no es una casa de apuestas, y no apuestes lo que diga una 
 - Tipografías: Big Shoulders Display, Atkinson Hyperlegible, Kaushan Script, Caveat y Courier Prime (SIL Open Font License).
 
 El proyecto selecciona y transforma estos datos; no implica respaldo de sus autores.
+
+## Licencia
+
+- **Código:** [MIT](LICENSE).
+- **Conectoma MaleCNS:** CC BY 4.0; la atribución y el detalle de lo que se usa están en [`docs/malecns.md`](docs/malecns.md).
+- **Datos de partidos:** el repo guarda datos obtenidos de API-Football (partidos de la LPF y de la Selección de 2022 a 2024, en `data/history/`) y de TheSportsDB (partidos normalizados en `data/matches.json`, con enlaces a sus escudos), además de los ratings de World Football Elo Ratings en `data/international/`. Esos datos siguen sujetos a los términos de cada servicio y no quedan cubiertos por la licencia MIT.
