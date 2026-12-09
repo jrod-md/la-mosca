@@ -48,6 +48,7 @@ La Mosca es una simulación pública y autónoma: un cerebro construido a partir
 - [Cómo funciona](docs/como-funciona.md): metodología completa, validación, reglas de la casa y limitaciones.
 - [MaleCNS](docs/malecns.md): cómo se extrajo el cerebro del conectoma.
 - [Desarrollo](docs/desarrollo.md): correrlo localmente, arquitectura, automatización y datos.
+- Ficha técnica en PDF (3 páginas): [español](docs/ficha/La_Mosca_ficha_es.pdf) · [English](docs/ficha/La_Mosca_ficha_en.pdf).
 
 ## Aviso y créditos
 
