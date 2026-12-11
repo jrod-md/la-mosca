@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T05:13:12.116Z",
+ "updatedAt": "2026-12-11T05:44:52.985Z",
  "matches": [
   {
    "id": "af:1332244",
@@ -11532,9 +11532,12 @@
     "sourceId": "nt:PA",
     "badge": null
    },
-   "status": "scheduled",
-   "rawStatus": "eloratings:fixture",
-   "score": null,
+   "status": "finished",
+   "rawStatus": "eloratings:result",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
    "venue": "Perú",
    "venueCountry": "PE"
   },
