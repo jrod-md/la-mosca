@@ -2725,6 +2725,31 @@
    "settled": 0,
    "placed": 0,
    "passed": 0
+  },
+  {
+   "at": "2026-12-18T12:32:14.643Z",
+   "job": "sync-matches",
+   "ok": true,
+   "window": {
+    "from": "2026-12-15",
+    "to": "2026-12-25"
+   },
+   "fetched": 0,
+   "added": 0,
+   "updated": 0,
+   "newlyFinished": [],
+   "unsettled": [],
+   "warnings": [
+    "eloratings ratings unavailable after 3 attempts (World.tsv had only 0 teams); kept the saved ratings"
+   ]
+  },
+  {
+   "at": "2026-12-18T12:37:11.087Z",
+   "job": "fly-daily",
+   "ok": true,
+   "settled": 0,
+   "placed": 0,
+   "passed": 0
   }
  ]
 }
