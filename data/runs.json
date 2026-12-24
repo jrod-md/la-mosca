@@ -2860,6 +2860,28 @@
    "settled": 0,
    "placed": 0,
    "passed": 0
+  },
+  {
+   "at": "2026-12-24T13:42:12.762Z",
+   "job": "sync-matches",
+   "ok": true,
+   "window": {
+    "from": "2026-12-21",
+    "to": "2026-12-31"
+   },
+   "fetched": 4,
+   "added": 0,
+   "updated": 0,
+   "newlyFinished": [],
+   "unsettled": []
+  },
+  {
+   "at": "2026-12-24T13:45:08.477Z",
+   "job": "fly-daily",
+   "ok": true,
+   "settled": 0,
+   "placed": 0,
+   "passed": 0
   }
  ]
 }
